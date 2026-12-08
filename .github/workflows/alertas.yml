@@ -2,10 +2,6 @@
 name: Alertas SmileGames
 
 on:
-  schedule:
-    - cron: '0,30 13-23 * * *'
-    - cron: '0,30 0 * * *'
-    - cron: '0 1 * * *'
   workflow_dispatch:
 
 permissions:
